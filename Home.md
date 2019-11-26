@@ -3,7 +3,7 @@ The Thingsboard **IoT Gateway** is an open-source solution that allows you to in
 
 Thingsboard is an open-source IoT platform for data collection, processing, visualization, and device management. See [**What is Thingsboard?**](https://thingsboard.io/docs/getting-started-guides/what-is-thingsboard/) if you are new platform user. 
 
-![IoT Gateway architecture](./wiki/img/Python_gateway.jpg?raw=true "IoT Gateway architecture")
+![IoT Gateway architecture](https://github.com/thingsboard/thingsboard-gateway/tree/develop/2.4-python/wiki/img?raw=true "IoT Gateway architecture")
 
 ### Gateway features
 
