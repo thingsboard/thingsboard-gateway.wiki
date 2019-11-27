@@ -1,1 +1,0 @@
-Please looking for documentation [**here**](https://thingsboard.io/docs/iot-gateway/).
